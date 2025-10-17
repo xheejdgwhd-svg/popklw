@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Пополнение баланса — Cookie Stock</title>
+  <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+  <div class="page-bg"></div>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-icon" aria-hidden="true"></span>
+        <span class="brand-text">Cookie Stock</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link">Главная</a>
+        <a href="support.html" class="nav-link">Поддержка</a>
+      </nav>
+      <div class="nav-cta">
+        <a href="#" class="pill balance"><span class="i user"></span>₽0.00</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" style="padding:40px 20px 80px">
+    <h1 style="margin:0 0 18px;font-weight:900">Пополнение баланса</h1>
+
+    <div class="card" style="padding:20px;border:1px solid var(--border);border-radius:16px;background:rgba(255,255,255,.02)">
+      <label for="sum" style="display:block;margin-bottom:8px;font-weight:700">Сумма пополнения</label>
+      <div style="display:flex;gap:8px;align-items:center;margin-bottom:12px">
+        <span class="pill">₽</span>
+        <input id="sum" type="number" min="10" step="10" value="100" style="flex:1;padding:12px;border-radius:12px;border:1px solid var(--border);background:rgba(255,255,255,.02);color:var(--txt)">
+      </div>
+
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px">
+        <button class="pill">100 ₽</button>
+        <button class="pill">500 ₽</button>
+        <button class="pill">1000 ₽</button>
+        <button class="pill">2000 ₽</button>
+      </div>
+
+      <h3 style="margin:16px 0 6px">Способ оплаты</h3>
+      <ul style="margin:0;padding-left:18px;color:var(--muted)">
+        <li><strong>CryptoBot</strong> — Криптовалюта USDT</li>
+        <li><strong>СБП</strong> — Система быстрых платежей от 10 рублей</li>
+        <li><strong>Банковская карта</strong> — Visa, Mastercard, Мир от 50 рублей</li>
+      </ul>
+
+      <a href="#" class="btn btn-primary" style="margin-top:18px;display:inline-flex">Перейти к оплате</a>
+    </div>
+
+    <div style="margin-top:28px">
+      <h2 style="margin:0 0 10px;font-weight:900">История пополнений</h2>
+      <div class="card" style="padding:16px;border:1px solid var(--border);border-radius:16px;background:rgba(255,255,255,.02)">
+        История пополнений пуста
+      </div>
+    </div>
+  </main>
+
+  <footer class="container" style="padding:20px 0 60px;color:var(--muted)">
+    © 2025 Cookie Stock. Все права защищены.
+    <div><a href="terms.html">Условия использования</a> • <a href="privacy.html">Политика конфиденциальности</a></div>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
